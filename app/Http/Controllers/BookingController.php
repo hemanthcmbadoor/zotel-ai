@@ -33,19 +33,4 @@ class BookingController extends Controller
 
         return view('search', compact('results'));
     }
-
-    /**
-     * Pure API endpoint that returns JSON.
-     * Required for the assignment objective.
-     */
-    // public function apiSearch(SearchRequest $request)
-    // {
-    //     $results = $this->searchService->search($request->validated());
-
-    //     return response()->json([
-    //         'status' => 'success',
-    //         'inventory_source' => 'local_db',
-    //         'data' => $results
-    //     ]);
-    // }
 }
