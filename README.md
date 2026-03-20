@@ -14,8 +14,8 @@ A high-performance Laravel-based search engine for hotel room availability and d
 
 1. **Clone and Install:**
    ```bash
-   git clone 
-   cd ZotelAi
+   git clone https://github.com/hemanthcmbadoor/zotel-ai.git
+   cd zotel-ai
    composer install
    npm install && npm run build
    ```
