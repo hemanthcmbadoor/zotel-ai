@@ -33,7 +33,6 @@ class RoomType extends Model
 
     /**
      * Define the random_image attribute.
-     * Access this in Blade using $roomType->random_image
      */
     protected function randomImage(): Attribute
     {
